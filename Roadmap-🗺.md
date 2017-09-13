@@ -1,4 +1,3 @@
-# Roadmap 🗺
 In this document I attempt to map out the project to the best of my ability. I pay attention to what elements have to be created, how they should function and, if necessary, why.
 
 Let's get right started!
